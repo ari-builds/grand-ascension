@@ -229,12 +229,12 @@ footer { margin-top: 5rem; border-top: 1px solid var(--line); background: var(--
 .footer-grid { display: grid; gap: 2rem; padding: 3rem 0; }
 footer h4 { font-family: "Outfit", sans-serif; text-transform: uppercase; letter-spacing: .16em; font-size: .72rem; color: var(--gold-solid); margin: 0 0 .8rem; }
 footer .links { display: flex; flex-direction: column; gap: .4rem; font-size: .9rem; color: #a99f86; }
-footer .links a { min-height: 44px; display: flex; align-items: center; }
+footer .links a { min-height: 44px !important; min-width: 44px !important; display: inline-flex !important; align-items: center; padding: .5rem .75rem; line-height: 1.4; }
 footer .links a:hover { color: var(--gold-solid-2); }
-footer .ftr-phone { font-family: "Playfair Display", serif; font-size: 1.6rem; font-weight: 700; color: var(--gold-solid); min-height: 44px; display: inline-flex; align-items: center; }
+footer .ftr-phone { font-family: "Playfair Display", serif; font-size: 1.6rem; font-weight: 700; color: var(--gold-solid); min-height: 44px !important; display: inline-flex !important; align-items: center; }
 footer .copy { border-top: 1px solid rgba(233, 226, 205, .12); padding: 1.1rem; text-align: center; font-size: .72rem; color: #a99f86; }
 footer .legal-links { margin-top: .7rem; display: flex; flex-wrap: wrap; gap: .2rem 1.1rem; justify-content: center; }
-footer .legal-links a { color: #a99f86; min-height: 44px; display: inline-flex; align-items: center; }
+footer .legal-links a { color: #a99f86; min-height: 44px !important; display: inline-flex !important; align-items: center; }
 footer .legal-links a:hover { color: var(--gold-solid-2); }
 
 /* Legal pages */
