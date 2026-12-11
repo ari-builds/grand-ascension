@@ -202,6 +202,7 @@ keys: ["complete repair", "repair package", "complete premium", "premium package
         return;
       }
       chat.classList.add("open");
+      document.body.classList.add("ga-chat-open");
       if (!body.dataset.started) {
         body.dataset.started = "1";
         botMsg(
@@ -231,6 +232,7 @@ keys: ["complete repair", "repair package", "complete premium", "premium package
 
   function close() {
     document.getElementById("gaChat").classList.remove("open");
+    document.body.classList.remove("ga-chat-open");
   }
 
   function botMsg(text, then) {
