@@ -522,4 +522,16 @@ footer .legal-links a[href^="tel:"] {
   justify-content: center;
 }
 
+/* All inline content links - ensure 44px tap target on mobile */
+@media (max-width: 767px) {
+  main a:not(.btn):not(.chip):not(.ga-chip) {
+    min-height: 44px !important;
+    min-width: 44px !important;
+    display: inline-flex !important;
+    align-items: center;
+    padding: .5rem .75rem;
+    margin: -.5rem -.75rem;
+  }
+}
+
 
