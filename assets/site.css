@@ -403,7 +403,7 @@ body.rnm-locked { overflow: hidden; }
 @media (max-width: 767px) {
   .gpref {
     left: 12px !important;
-    bottom: 90px !important; /* above sticky bar */
+    bottom: 106px !important; /* above sticky bar (101px tall + 5px gap) */
     height: 44px !important;
     padding: 0 14px 0 6px !important;
     font-size: 14px !important;
@@ -423,10 +423,10 @@ body.rnm-locked { overflow: hidden; }
   min-height: 44px;
 }
 @media (max-width: 767px) {
-  #gaChatOpen { bottom: 90px; right: 8px; padding: .6rem .8rem; font-size: .8rem; min-width: 44px; min-height: 44px; }
+  #gaChatOpen { bottom: 106px; right: 8px; padding: .6rem .8rem; font-size: .8rem; min-width: 44px; min-height: 44px; }
   #gaChatOpen span { display: none; } /* Hide text on very narrow screens */
   #gaChatOpen .dot { margin: 0; }
-  #gaChat.open { bottom: 90px; }
+  #gaChat.open { bottom: 106px; }
 }
 @media (max-width: 400px) {
   #gaChatOpen { right: 4px; padding: .5rem .6rem; min-width: 44px; min-height: 44px; }
