@@ -1,0 +1,28 @@
+/* Self-hosted fonts, subset to the characters this site actually renders.
+   Replaces the Google Fonts request (was ~229 KB across 7 files; now ~56 KB).
+   Rendering identical: same families, same weights, font-display:swap. */
+
+/* ---- core: preloaded in <head>, needed for first paint ---- */
+@font-face{
+  font-family:'Outfit';
+  font-style:normal;
+  font-weight:100 900;
+  font-display:swap;
+  src:url('fonts/Outfit.woff2') format('woff2');
+}
+@font-face{
+  font-family:'Playfair Display';
+  font-style:normal;
+  font-weight:400 900;
+  font-display:swap;
+  src:url('fonts/PlayfairDisplay.woff2') format('woff2');
+}
+
+/* ---- extended: loaded on demand (em inside Playfair headings) ---- */
+@font-face{
+  font-family:'Playfair Display';
+  font-style:italic;
+  font-weight:500;
+  font-display:swap;
+  src:url('fonts/PlayfairDisplay-Italic.woff2') format('woff2');
+}
