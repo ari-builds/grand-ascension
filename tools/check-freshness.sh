@@ -36,6 +36,12 @@ if [ $# -ge 2 ]; then
     echo "freshness: base ref $base not found (first push?) - skipping range check"
     exit 0
   fi
+  # Correction escape hatch: a commit whose message has a line starting with
+  # "freshness-ok: <reason>" may change stamps alone (retroactive fixes).
+  if git log --format=%B "$base..$head" | grep -qi '^freshness-ok:'; then
+    echo "freshness: waiver found in commit message - allowing stamp-only change"
+    exit 0
+  fi
   files=$(git diff --name-only "$base" "$head" -- '*.html' '*.xml' '*.md' || true)
   for f in $files; do
     check_file "$f" "$(git diff -U0 "$base" "$head" -- "$f")"
